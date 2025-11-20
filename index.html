@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lato:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="assets/Todoly_logo.png" alt="logo" height="30px">
+            <p>todoly</p>
+        </div>
+        <button id="theme-switcher">🌙</button>
+    </nav>
+    <div class="container">
+        <div class="header">
+            <h1><span class="title">Manage tasks</span></h1>
+        </div>
+        <div class="input-container">
+            <input type="text" id="todo-input" placeholder="Add a new to-do...">
+            <button id="add-button">Add</button>
+        </div>
+        <ul id="todo-list"></ul>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
